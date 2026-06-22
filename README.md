@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏖️ Vila do Sol - Landing Page Template (Hostel & Pousada)
 
-## Getting Started
+Landing Page de alta conversão e estrutura modular desenvolvida sob medida para o nicho de **Hotéis, Hostels e Pousadas**. O projeto foi construído focando em performance extrema, design moderno (Clean Sofisticado) e total otimização para dispositivos móveis, garantindo que viajantes vindos de redes sociais como o Instagram tenham acesso rápido a acomodações, diferenciais e localização.
 
-First, run the development server:
+Este projeto foi arquitetado como um modelo **White Label (reutilizável)**. Toda a informação, imagens, links e ícones do site são controlados por um único arquivo de configuração centralizado, permitindo clonar e adaptar a estrutura para novos clientes em menos de 5 minutos.
+
+## 🚀 Tecnologias Utilizadas
+
+* **Next.js** (React Framework com App Router)
+* **TypeScript** (Tipagem estática e segurança de código)
+* **Tailwind CSS** (Estilização utilitária, responsiva e moderna)
+* **Lucide React** (Iconografia leve e minimalista)
+
+## ✨ Diferenciais do Projeto
+
+* ⚙️ **Arquitetura Modular (White Label):** Dados totalmente desvinculados dos componentes. Atualize o arquivo `src/config/pousadaData.tsx` e altere textos, tags, imagens e links do WhatsApp de todas as acomodações instantaneamente.
+* 📱 **Mobile-First de Alta Performance:** Interface fluida e milimetricamente ajustada para telas de celulares, garantindo carregamento rápido mesmo em redes móveis (3G/4G).
+* 🎨 **Estética Clean Premium:** Visual minimalista com tons terrosos e azul-marinho (`stone-50` e `cyan-900`), transmitindo conforto, descanso e sofisticação aos usuários.
+* 💬 **Funil de Vendas Diretas pelo WhatsApp:** Links personalizados e codificados por tipo de acomodação. Quando o cliente clica no quarto desejado, a recepção já recebe uma mensagem mastigada com o nome exato da suíte escolhida, acelerando o fechamento da reserva e evitando as altas comissões de plataformas como o Booking.
+* 📉 **Custo de Infraestrutura Otimizado:** Configurado para rodar na Vercel com custo mensal de hospedagem zerado (**R$ 0,00/mês**), exigindo apenas a manutenção anual do domínio do cliente.
+
+### 🛠️ Como Executar o Projeto Localmente
+
+1. Clone o repositório:
+
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/AndreyCadmo/Hostel-experience.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Entre na pasta do projeto:
+```bash
+cd Hostel-experience
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+3. Instale as dependências:
+```bash
+npm install
+# ou
+yarn install
+# ou
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. Execute o servidor de desenvolvimento:
+```bash
+npm run dev
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Abra [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) no seu navegador para ver o resultado.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Deploy
+
+O deploy deste projeto é feito de forma contínua através da **Vercel**, conectada diretamente a este repositório do GitHub. Qualquer alteração na branch principal disparará uma nova atualização automática em produção.
+
+---
+
+
+Desenvolvido com 🚀 por [Andrey Cadmo](https://andreycadmo.dev.br).
